@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.4.0",
+  "versionCode": 6,
+  "versionName": "0.4.1",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/CamiloFerreira/CPTSAcademy-releases/releases/download/v0.4.0/CPTSAcademy-0.4.0.apk",
-  "sha256": "e593421f692ba71d11398a07de8dc9123d94caae28ecd38f58c3a15115dca0c7",
-  "notes": "Actualizaciones automáticas desde la app y soporte de actualización obligatoria."
+  "apkUrl": "https://github.com/CamiloFerreira/CPTSAcademy-releases/releases/download/v0.4.1/CPTSAcademy-0.4.1.apk",
+  "sha256": "9063219f42669c4ca6290be20aef5e5130e9dce692b34e21416526425f514b26",
+  "notes": "Versión de prueba del actualizador."
 }
