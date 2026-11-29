@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "0.4.3",
-  "minVersionCode": 8,
-  "apkUrl": "https://github.com/CamiloFerreira/CPTSAcademy-releases/releases/download/v0.4.3/CPTSAcademy-0.4.3.apk",
-  "sha256": "2da8a62e1d826d5e749356edf38f21ddb0e54901deb0d88b4a18ac99dc1f0d0d",
-  "notes": "Sincronización en la nube (GitHub Gist) + contenido ampliado: SSRF, SSTI, Burp, Hydra, sqlmap, reporting, playbook"
+  "versionCode": 9,
+  "versionName": "0.4.4",
+  "minVersionCode": 9,
+  "apkUrl": "https://github.com/CamiloFerreira/CPTSAcademy-releases/releases/download/v0.4.4/CPTSAcademy-0.4.4.apk",
+  "sha256": "8cdee9caf20789a744a29f13e2793a5e83aaab0bc639e450405c05f0e97c25bd",
+  "notes": "Sincronización en la nube via SAF (elige Drive, Dropbox, OneDrive, Mega, almacenamiento local…) + contenido ampliado: SSRF, SSTI, Burp, Hydra, sqlmap, reporting, playbook"
 }
